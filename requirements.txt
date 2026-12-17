@@ -1,0 +1,12 @@
+earthengine-api
+joypy
+matplotlib
+numpy
+pandas
+rasterio
+scikit-learn
+scipy
+statsmodels
+tensorflow
+tqdm
+umap-learn

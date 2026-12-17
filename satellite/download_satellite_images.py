@@ -38,7 +38,7 @@ import pandas as pd
 
 ee.Initialize()
 
-print("Earth Engine initialized successfully.")
+print("Earth Engine initialised successfully.")
 
 
 # ============================================================

@@ -1,0 +1,27 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Credentials and environment secrets
+*.json
+.env
+
+# Large data, imagery, weights, and generated outputs
+data/
+outputs/
+weights/
+*.tif
+*.tiff
+*.h5
+*.ckpt
+
+# OS files
+.DS_Store
+Thumbs.db
